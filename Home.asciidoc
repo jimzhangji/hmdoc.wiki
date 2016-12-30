@@ -1,19 +1,14 @@
-Welcome to HM Doc!
-------------------------
-=Architect
-AsciiDocLIVE is a *free online http://www.methods.co.nz/asciidoc/[AsciiDoc^]
-editor*.
+= Introduction to HM Open API
+Doc Writer <doc@example.com>
 
-* Just type AsciiDoc source text into the *left* pane,
-* ...and the live preview appears in the *right* pane!
+A preface about http://asciidoc.org[AsciiDoc].
 
-What's AsciiDoc?
-~~~~~~~~~~~~~~~~~
+== First Section
 
-AsciiDoc is a human-readable text document format for writing notes,
-documentation, articles, books, ebooks, slideshows, web pages, man pages and
-blogs, and more. AsciiDoc files can be translated to many formats including
-HTML, PDF, EPUB, and man page.
+* Introduction
+* Architecture
+* Process
+* API
 
-To learn more, visit the AsciiDoc home page at
-http://www.methods.co.nz/asciidoc/[^].
+[source,http]
+puts "Hello, World!"
