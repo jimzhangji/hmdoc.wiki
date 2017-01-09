@@ -13,5 +13,8 @@ A preface about http://asciidoc.org[AsciiDoc].
 [source,http]
 puts "Hello, World!"
 
-test
+include "intro":
 [[include:intro]]
+
+include "intro.asciidoc":
+[[include:intro.asciidoc]]
