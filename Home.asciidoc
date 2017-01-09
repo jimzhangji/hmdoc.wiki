@@ -14,4 +14,4 @@ A preface about http://asciidoc.org[AsciiDoc].
 puts "Hello, World!"
 
 test
-[[include::intro]]
+[[include:intro]]
