@@ -12,3 +12,5 @@ A preface about http://asciidoc.org[AsciiDoc].
 
 [source,http]
 puts "Hello, World!"
+
+include::intro.asciidoc[]
